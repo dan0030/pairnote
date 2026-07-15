@@ -45,21 +45,3 @@ npm run dev
 3. GitHub Pages, Cloudflare Pages 또는 개인 서버에 업로드합니다.
 
 일반 사이트 HTML에는 검색 제외 메타 태그가 기본 포함됩니다. 검색 노출이 필요한 공개 페이지라면 `<meta name="robots" ...>` 줄을 제거하세요.
-
-## GitHub Pages로 편집기 공개하기
-
-이 저장소에는 GitHub Pages용 정적 빌드와 자동 배포 워크플로가 포함되어 있습니다.
-
-1. GitHub에서 새 저장소를 만들고 이 프로젝트의 전체 파일을 `main` 브랜치에 올립니다.
-2. 저장소의 `Settings` → `Pages`로 이동합니다.
-3. `Build and deployment`의 `Source`를 `GitHub Actions`로 선택합니다.
-4. 상단 `Actions`에서 `Deploy Pairnote to GitHub Pages` 작업이 끝날 때까지 기다립니다.
-5. `Settings` → `Pages`에 표시되는 주소를 공유합니다.
-
-GitHub Free에서 Pages를 사용하려면 저장소를 공개로 만드는 편이 가장 간단합니다. GitHub Pro 이상은 비공개 저장소에서도 Pages를 사용할 수 있지만, 배포된 Pages 사이트 자체는 공개 주소입니다. 이 프로젝트에는 검색 제외 메타 태그가 포함되어 있으나 링크가 유출되었을 때 접속을 차단하는 비밀번호 기능은 아닙니다.
-
-YouTube 광고는 YouTube가 관리합니다. IFrame Player API는 광고 감지·자동 건너뛰기 기능을 제공하지 않으므로 Pairnote에도 광고 건너뛰기 기능은 포함되지 않습니다.
-
-## 공개 범위
-
-이 저장소는 비공개 저장소로 사용하는 것을 권장합니다. 사이트에는 검색 엔진 제외 메타데이터가 포함되어 있지만, 공개된 웹 주소를 아는 사람의 접속까지 막아주지는 않습니다. 실제 접근 제한이 필요하면 호스팅 서비스의 로그인·접근 정책을 사용하세요.
